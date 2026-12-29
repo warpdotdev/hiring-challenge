@@ -6,3 +6,10 @@ This is a programming challenge for candidates who are interested in applying to
 Participation in the challenge is optional. You can still submit an application without doing the hiring challenge.
 
 Get started by reading the [challenge description](mission_challenge.md). Good luck!
+
+## Solution
+The script [solve.awk](solve.awk) finds the answer. Run it with:
+
+```sh
+awk -f solve.awk space_missions.log
+```
